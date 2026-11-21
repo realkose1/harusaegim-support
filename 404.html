@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>없는 페이지 · 하루새김</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/harusaegim-support/favicon-32.png" type="image/png" sizes="32x32">
+<style>
+  /* 앱과 같은 색(docs/디자인.md). 밝은 화면은 동양 한지, 어두운 화면은 먹색. 낙관은 인주 */
+  :root {
+    color-scheme: light;
+    --bg: #F2ECE0; --bg-hi: #F9F5EC; --ink: #1E1B17; --ink-4: #6A6357;
+    --seal: #B3312B; --on-seal: #F6F0E5;
+    --serif: "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", "Batang", serif;
+    --sans: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { color-scheme: dark; --bg: #0D0C0A; --bg-hi: #1B1916; --ink: #F1EBDF; --ink-4: #9A9388; }
+  }
+  :root[data-theme="dark"] { color-scheme: dark; --bg: #0D0C0A; --bg-hi: #1B1916; --ink: #F1EBDF; --ink-4: #9A9388; }
+  * { box-sizing: border-box; }
+  /* 한글은 낱말 단위로 줄을 바꾼다(docs/디자인.md) */
+  html { word-break: keep-all; overflow-wrap: break-word; }
+  body {
+    margin: 0; min-height: 100vh; padding: 24px 16px;
+    display: grid; place-items: center; text-align: center;
+    background-color: var(--bg);
+    background-image: radial-gradient(120% 70% at 100% 0%, var(--bg-hi), var(--bg) 62%);
+    background-repeat: no-repeat;
+    color: var(--ink); font: 16px/1.7 var(--sans);
+  }
+  .seal { display: inline-grid; grid-template-columns: 1fr 1fr; place-items: center; width: 64px; height: 64px; padding: 9px; background: var(--seal); color: var(--on-seal); border-radius: 3px; font: 700 19px/1 var(--serif); }
+  h1 { font: 300 28px/1.4 var(--serif); margin: 22px 0 8px; }
+  p { margin: 0 0 26px; color: var(--ink-4); }
+  a { display: inline-block; background: var(--ink); color: var(--bg); text-decoration: none; font-weight: 500; padding: 12px 26px; border-radius: 999px; }
+</style>
+<body>
+<main>
+  <div class="seal" aria-hidden="true"><span>하</span><span>루</span><span>새</span><span>김</span></div>
+  <h1>없는 장입니다</h1>
+  <p>주소가 바뀌었거나 없는 페이지입니다.</p>
+  <a href="/harusaegim-support/">하루새김 처음으로</a>
+</main>
+</body>
+</html>

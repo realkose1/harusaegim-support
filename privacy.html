@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>개인정보 처리방침 · 하루새김</title>
+<meta name="description" content="하루새김 iOS 앱의 개인정보 처리방침. 하루새김은 개인정보를 모으지 않습니다.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F2ECE0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0C0A" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://realkose1.github.io/harusaegim-support/privacy">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  /* 앱과 같은 색(docs/디자인.md). 밝은 화면은 동양 한지, 어두운 화면은 먹색. 낙관은 인주 */
+  :root {
+    color-scheme: light;
+    --bg: #F2ECE0; --bg-hi: #F9F5EC;
+    --ink: #1E1B17; --ink-2: #36312A; --ink-3: #5F584D; --ink-4: #6A6357;
+    --rule: rgba(30, 27, 23, .12);
+    --seal: #B3312B; --on-seal: #F6F0E5; --link: #B3312B;
+    --serif: "Noto Serif KR", "Nanum Myeongjo", "AppleMyungjo", "Batang", serif;
+    --sans: "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, -apple-system, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bg: #0D0C0A; --bg-hi: #1B1916;
+      --ink: #F1EBDF; --ink-2: #E4DDD0; --ink-3: #A8A195; --ink-4: #9A9388;
+      --rule: rgba(241, 235, 223, .10);
+      --link: #E07A6E;
+    }
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0D0C0A; --bg-hi: #1B1916;
+    --ink: #F1EBDF; --ink-2: #E4DDD0; --ink-3: #A8A195; --ink-4: #9A9388;
+    --rule: rgba(241, 235, 223, .10);
+    --link: #E07A6E;
+  }
+  * { box-sizing: border-box; }
+  /* 한글은 낱말 단위로 줄을 바꾼다(docs/디자인.md) */
+  html { word-break: keep-all; overflow-wrap: break-word; }
+  body {
+    margin: 0; min-height: 100vh;
+    background-color: var(--bg);
+    background-image: radial-gradient(120% 70% at 100% 0%, var(--bg-hi), var(--bg) 62%);
+    background-repeat: no-repeat;
+    color: var(--ink-2); font: 16px/1.75 var(--sans);
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left)) 0 max(16px, env(safe-area-inset-right)); }
+  a { color: var(--link); text-underline-offset: 3px; }
+  b { color: var(--ink); font-weight: 600; }
+  header { padding: max(40px, env(safe-area-inset-top)) 0 20px; }
+  .brand { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; color: var(--ink-3); font-size: 14px; text-decoration: none; }
+  .seal { display: inline-grid; grid-template-columns: 1fr 1fr; place-items: center; width: 30px; height: 30px; padding: 4px; background: var(--seal); color: var(--on-seal); border-radius: 2px; font: 700 10px/1 var(--serif); }
+  h1 { font: 300 30px/1.3 var(--serif); color: var(--ink); margin: 0; }
+  main { padding-bottom: 24px; }
+  .lead { font: 400 18px/1.8 var(--serif); color: var(--ink); margin: 0 0 8px; }
+  h2 { font: 400 20px/1.4 var(--serif); color: var(--ink); margin: 32px 0 10px; padding-top: 20px; border-top: 1px solid var(--rule); }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 1.2em; }
+  li { margin: 0 0 8px; }
+  footer { border-top: 1px solid var(--rule); margin-top: 32px; padding: 18px 0 max(36px, env(safe-area-inset-bottom)); font-size: 14px; color: var(--ink-4); }
+  footer p { margin: 0 0 6px; }
+</style>
+<body>
+<header class="wrap">
+  <a class="brand" href="./"><span class="seal" aria-hidden="true"><span>하</span><span>루</span><span>새</span><span>김</span></span>하루새김</a>
+  <h1>개인정보 처리방침</h1>
+</header>
+
+<main class="wrap">
+  <p class="lead">하루새김은 개인정보를 모으지 않습니다. 가입과 로그인이 없고, 앱은 어떤 서버로도 정보를 보내지 않습니다.</p>
+
+  <h2>1. 모으는 정보</h2>
+  <p>없습니다. 이름, 연락처, 위치, 사진, 기기 식별값, 앱을 쓴 기록을 받지 않습니다. 광고, 추적, 사용 분석 도구를 넣지 않았습니다.</p>
+
+  <h2>2. 서버가 없습니다</h2>
+  <p>주제 아홉 개의 1년치 문장은 모두 앱 안에 들어 있습니다. 앱은 문장을 받거나 기록을 보내려고 인터넷에 접속하지 않으며, 하루새김이 운영하는 서버도 없습니다.</p>
+
+  <h2>3. 기기 안에 저장하는 것</h2>
+  <p>앱을 쓰는 데 필요한 다음 값만 기기 안에 적어 둡니다.</p>
+  <ul>
+    <li>고른 주제(다섯 개까지)와 처음 실행 화면을 마쳤는지</li>
+    <li>알림을 받을지, 알림으로 받을 주제, 받을 시각</li>
+    <li>담아둔 문장(문장 번호와 담은 차례)</li>
+  </ul>
+  <p>이 값들은 앱과 홈 화면 위젯이 함께 읽는 기기 안 저장 공간(애플의 앱 그룹 기능)에 둡니다. 기기 밖으로 나가지 않고, 앱을 지우면 함께 지워집니다. 기기를 iCloud나 컴퓨터에 백업하면 다른 앱의 자료처럼 그 백업에 함께 들어갈 수 있으며, 백업은 애플의 방침을 따릅니다.</p>
+  <p>홈 화면 위젯마다 고른 주제는 iOS가 그 위젯의 설정으로 기기 안에 보관합니다.</p>
+
+  <h2>4. 알림</h2>
+  <p>하루 한 번 오는 알림은 iOS가 기기 안에서 정해진 시각에 띄우는 예약 알림입니다. 바깥 서버에서 보내는 알림(푸시 알림)을 쓰지 않습니다.</p>
+  <ul>
+    <li>알림을 받겠다고 했을 때만 iOS가 알림 허락을 묻습니다.</li>
+    <li>앱은 앞으로 30일치 알림을 기기 안에 예약해 둡니다. 앱을 열 때, 설정을 바꿀 때, 그리고 iOS가 정한 때에 잠깐 깨어날 때(백그라운드 새로 고침) 기기 안에서 예약을 다시 채웁니다. 이때도 인터넷으로 보내는 것은 없습니다.</li>
+    <li>알림을 끄면 예약해 둔 알림을 모두 지웁니다.</li>
+  </ul>
+
+  <h2>5. 사진 권한</h2>
+  <p>문장 카드를 공유 창에서 '이미지 저장'으로 사진에 저장할 때만, 사진에 그림을 더하는 권한을 묻습니다. 사진 보관함을 읽지 않습니다.</p>
+
+  <h2>6. 공유</h2>
+  <p>공유 단추를 누르면 iOS 공유 창이 열립니다. 무엇을 누구에게 보낼지는 사용자가 정하며, 문장 카드와 글은 사용자가 고른 앱으로만 갑니다. 넘어간 뒤에는 그 앱의 방침을 따릅니다.</p>
+
+  <h2>7. 제3자 제공과 추적</h2>
+  <p>다른 회사나 사람에게 넘기는 정보가 없습니다. 다른 회사의 앱이나 웹사이트에 걸쳐 사용자를 따라가는 추적을 하지 않습니다.</p>
+
+  <h2>8. 바깥 링크와 이 웹사이트</h2>
+  <p>앱의 '주제와 알림' 창 맨 아래 '개인정보 처리방침'과 '문의'를 누르면 Safari가 이 웹사이트를 엽니다. 이 웹사이트는 쿠키, 방문 분석, 바깥 글꼴을 쓰지 않습니다. 웹사이트는 Cloudflare에서 운영하므로, 접속을 처리하는 과정에는 Cloudflare의 방침이 함께 적용됩니다.</p>
+
+  <h2>9. 아이와 청소년</h2>
+  <p>하루새김은 나이와 상관없이 누구에게서도 개인정보를 받지 않습니다.</p>
+
+  <h2>10. 바뀔 때와 문의</h2>
+  <p>이 방침이 바뀌면 이 페이지에 고친 날짜와 함께 알립니다. 앱이 정보를 다루는 방식이 바뀌는 경우에는 그 업데이트를 내기 전에 이 페이지를 먼저 고칩니다.</p>
+  <p>궁금한 점은 <a href="mailto:gsh0729@naver.com">gsh0729@naver.com</a>로 보내 주세요.</p>
+</main>
+
+<footer class="wrap">
+  <p>시행일 2026년 11월 21일</p>
+  <p><a href="./">하루새김</a> · <a href="support">지원</a></p>
+</footer>
+</body>
+</html>
